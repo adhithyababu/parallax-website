@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie's Delight</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    .parallax {
+      height: 100vh;
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .bg1 { background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80'); }
+    .bg2 { background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80'); }
+    .bg3 { background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80'); }
+
+    .parallax h1 {
+      font-size: 4rem;
+      background: rgba(0,0,0,0.4);
+      padding: 20px 40px;
+      border-radius: 10px;
+    }
+
+    .content {
+      padding: 60px 20px;
+      text-align: center;
+      background: #fff;
+      color: #333;
+    }
+
+    .content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .recipes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .recipe-card {
+      background: #f9f9f9;
+      width: 300px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .recipe-card:hover {
+      transform: scale(1.05);
+    }
+
+    .recipe-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .recipe-card h3 {
+      margin: 15px 0 10px;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="parallax bg1">
+    <h1>🍴 Foodie's Delight 🍴</h1>
+  </div>
+
+  <!-- About -->
+  <div class="content">
+    <h2>Welcome to My Food Blog</h2>
+    <p>Discover delicious recipes, cooking tips, and food photography that will inspire your taste buds. From traditional dishes to modern favorites, we’ve got something for every food lover!</p>
+  </div>
+
+  <!-- Recipes -->
+  <div class="parallax bg2">
+    <h1>Our Recipes</h1>
+  </div>
+
+  <div class="content">
+    <h2>Featured Recipes</h2>
+    <div class="recipes">
+      <div class="recipe-card">
+        <img src="https://i.pinimg.com/1200x/d1/4e/33/d14e336b764537e4f6dd04fe717a4f07.jpg" alt="Pasta">
+        <h3>Italian Pasta</h3>
+        <p>Creamy and rich pasta with authentic Italian flavors.</p>
+      </div>
+      <div class="recipe-card">
+        <img src="https://i.pinimg.com/1200x/71/f8/dd/71f8dd52a02a233c46f1ab4d88d22f7a.jpg" alt="Burger">
+        <h3>Cheese Burger</h3>
+        <p>Juicy homemade burger with melted cheese & fresh veggies.</p>
+      </div>
+      <div class="recipe-card">
+        <img src="https://i.pinimg.com/736x/ac/88/34/ac8834e9f4158bba443001338e3ba485.jpg" alt="Dessert">
+        <h3>Chocolate Cake</h3>
+        <p>Moist and soft cake topped with rich chocolate ganache.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery -->
+  <div class="parallax bg3">
+    <h1>Food Gallery</h1>
+  </div>
+
+  <div class="content">
+    <h2>Join the Journey</h2>
+    <p>Follow us for daily food inspiration and new recipes every week!</p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Foodie's Delight | Made with ❤️ for Food</p>
+  </footer>
+
+</body>
+</html>
